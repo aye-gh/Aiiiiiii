@@ -1,0 +1,20 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Place an Order | Sweet Bite</title><link rel="stylesheet" href="style.css"><script defer src="script.js"></script></head><body>
+<header class="site-header"><a class="logo" href="index.html">🍰 Sweet Bite</a><nav><a href="index.html">Home</a><a href="menu.html">Our Menu</a><a href="order.html">Order Now</a></nav></header>
+<section class="page-intro"><p class="eyebrow">Fresh treats are waiting</p><h1>Place your order</h1><p>Fill in the form and we will contact you to confirm.</p></section>
+<main class="form-wrap"><div class="notice" id="order-notice" style="display: none;"></div>
+<form id="order-form" class="order-form">
+<label>Full name<input type="text" name="customer_name" required maxlength="100" placeholder="Your name"></label>
+<label>Email address<input type="email" name="email" required placeholder="you@example.com"></label>
+<label>Phone number<input type="tel" name="phone" required placeholder="03xx-xxxxxxx"></label>
+<label>Delivery address<textarea name="address" required rows="3" placeholder="Enter your complete address"></textarea></label>
+<label>Select a product<select name="product_id" id="product" required><option value="">Choose a treat</option>
+<option value="1" data-price="1800">Chocolate Fudge Cake — Rs. 1,800</option>
+<option value="3" data-price="250">Classic Donuts — Rs. 250</option>
+<option value="2" data-price="450">Strawberry Cupcakes — Rs. 450</option>
+<option value="4" data-price="2200">Vanilla Birthday Cake — Rs. 2,200</option>
+</select></label>
+<label>Quantity<input type="number" name="quantity" id="quantity" min="1" max="20" value="1" required></label>
+<p class="total-preview">Estimated total: <strong id="total">Select a product</strong></p>
+<label>Extra instructions (optional)<textarea name="notes" rows="3" placeholder="Cake message, preferred delivery time, etc."></textarea></label>
+<button class="btn" type="submit">Submit Order</button></form></main>
+<footer>© <span id="current-year">2026</span> Sweet Bite Bakery</footer></body></html>
